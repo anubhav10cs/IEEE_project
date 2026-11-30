@@ -1,2 +1,4 @@
-week zero completed
+dev task 
+
+week zero
 
