@@ -1,4 +1,5 @@
-this line was changed again
+This line was changed on conflict/two.
+This line was changed on conflict/one.
 
 
 
