@@ -1,0 +1,23 @@
+Docker Explanations-
+
+Image= its like a template type of everything we need to run the applications
+
+container- its a instance of the image
+
+dockerfile= its a file which contains the image and how to build it
+
+image build = process of building a image from the image file 
+
+port mapping = connecting a port on your device to the one in the container
+
+bind mount =  making a particular file accesible to store data in the container
+
+volume - same as bind mount but is docker managed
+
+compose service = basically helps us run multi container applications
+ 
+compose network - it is a network which connects various docker containers
+
+container lifecycle - stages of the container - self explantory
+
+logs - outputs of the process inside the container
