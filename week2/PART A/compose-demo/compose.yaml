@@ -1,0 +1,9 @@
+services:
+  web:
+    image: nginx:alpine
+    ports:
+      - "8081:80"
+
+  client:
+    image: curlimages/curl:latest
+    command: sleep infinity
